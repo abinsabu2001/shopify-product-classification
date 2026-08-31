@@ -1,0 +1,13 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+require "bundler/setup"
+require_relative "../lib/product_taxonomy"
+require_relative "../lib/product_taxonomy/cli"
+
+begin
+  ProductTaxonomy::Cli.start(ARGV)
+rescue => e
+  puts "\e[1;31mError:\e[0m #{e.message}"
+  exit(1)
+end

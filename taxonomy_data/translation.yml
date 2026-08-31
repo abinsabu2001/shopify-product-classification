@@ -1,0 +1,12 @@
+source_language: en
+target_languages: [bg-BG, cs, da, de, el, es, fi, fr, hi, hr-HR, hu, id-ID, it, ja, ko, lt-LT, nb, nl, pl, pt-BR, pt-PT, ro-RO, ru, sk-SK, sl-SI, sv, th, tr, vi, zh-CN, zh-TW]
+default_workflow: async
+async_pr_mode: per_component
+component_prefix: product-taxonomy
+translation_profile: taxonomy
+components:
+  - name: return_reasons
+    audience: [buyer, merchant, partner]
+    owners: ['@Shopify/taxonomy-tree-squad']
+    paths:
+      - data/localizations/return_reasons/{{language}}.yml

@@ -1,0 +1,15 @@
+---
+- name: google
+  available_versions:
+  - google/2021-09-21
+- name: shopify
+  available_versions:
+  - shopify/2022-02
+  - shopify/2024-07
+  - shopify/2024-10
+  - shopify/2025-03
+  - shopify/2025-09
+  - shopify/2025-12
+  - shopify/2026-02
+  - shopify/2026-05
+  - shopify/2026-08
